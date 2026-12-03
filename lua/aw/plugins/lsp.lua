@@ -144,6 +144,8 @@ return {
                 -- 'zsh',
             },
         }
-        vim.lsp.enable('ctags_lsp')
+        if not AW.os('freebsd') then
+            vim.lsp.enable('ctags_lsp')
+        end
     end
 }

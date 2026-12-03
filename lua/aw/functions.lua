@@ -88,7 +88,9 @@ function AW.next_window()
     end
 end
 
--- AW.os compares or returns the OS's name
+-- AW.os returns the OS name, or whether it substring matches `name`
+-- darwin, freebsd, windows_nt
+-- Also accepts "mac.*" and "win.*"
 function AW.os(name)
     if name and name:lower():match('^mac') then
         name = 'darwin'
