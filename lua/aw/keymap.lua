@@ -50,7 +50,7 @@ map('n', 'ZS', cmd[[wall | qa]])
 map('n', 'ZX', cmd[[qa!]])
 
 -- S surrounds visual region
-map('x', 'S', cmd[[lua MiniSurround.add('visual')]])
+map('x', 'S', [[:<C-u>lua MiniSurround.add('visual')<CR>]])
 
 -- ^\ saves
 map({'i', 'n'}, '<C-\\>', cmd[[write]])
