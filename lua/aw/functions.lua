@@ -186,9 +186,5 @@ end
 -- Flash yanked lines
 -- This doesn't belong in this file, but it belongs even less in
 -- any other file.
-AW.autocmd('TextYankPost', function()
-    vim.hl.on_yank {
-        higroup   = 'IncSearch',
-        timeout   = 150
-    }
-end)
+AW.autocmd('TextYankPost', function() vim.hl.hl_op {higroup='Visual', timeout=150} end)
+AW.autocmd('TextPutPost',  function() vim.hl.hl_op {higroup='Visual', timeout=150} end)
